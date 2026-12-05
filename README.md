@@ -24,8 +24,8 @@ Rilis pertama mencakup autentikasi kasir, pencarian dan penampilan menu, pencata
 ## Cara menjalankan atau menggunakan repositori
 1. Kloning repositori:
    ```bash
-   git clone <URL_REPOSITORY_KANTINKITA>
-   cd <NAMA_REPOSITORY>
+   git clone https://github.com/muhammadhikmalramadhan15/uts-kantinkita-npm.git
+   cd uts-kantinkita-npm
    ```
 2. Baca visi dan kebutuhan pada direktori `docs/`.
 3. Lacak pekerjaan melalui Issue dan label pada GitHub.
